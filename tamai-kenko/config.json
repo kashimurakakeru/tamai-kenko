@@ -1,0 +1,20 @@
+{
+  "site_name": "玉井建工株式会社",
+  "site_name_en": "TAMAI KENKO",
+  "site_url": "https://example.com",
+  "_site_url_note": "【要確認】公開するドメインが決まったら書き換える（例: https://tamai-kenko.co.jp）。sitemap・canonical・構造化データに使われる。",
+  "tagline": "仙台の内装仕上工事（軽鉄天井・間仕切下地）",
+  "phone": "022-228-0661",
+  "address": "〒982-0833 宮城県仙台市太白区八木山弥生町17番30-5号",
+  "postal_code": "982-0833",
+  "region": "宮城県",
+  "locality": "仙台市太白区",
+  "street": "八木山弥生町17番30-5号",
+  "founded": "1976-11-29",
+  "representative": "鹿志村 毅",
+  "license": "宮城県知事許可（般-2）第8413号",
+  "form_endpoint": "",
+  "_form_endpoint_note": "【要確認】応募・問い合わせフォームの送信先（Formspree / Googleフォーム / Netlify Forms など）。空のままだと送信時に電話番号を案内する。",
+  "draft": true,
+  "_draft_note": "true の間は、黄色マーカーの【要確認】項目が見える。中身を埋めたら false にする。"
+}

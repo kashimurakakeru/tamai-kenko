@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<script>try{if(sessionStorage.getItem('seen'))document.documentElement.classList.add('seen')}catch(e){}</script>
+<title><%= h(page[:full_title]) %></title>
+<meta name="description" content="<%= h(page[:description]) %>">
+<link rel="canonical" href="<%= h(page[:url]) %>">
+<meta name="theme-color" content="#121c27">
+<meta property="og:type" content="<%= page[:og_type] || 'website' %>">
+<meta property="og:title" content="<%= h(page[:full_title]) %>">
+<meta property="og:description" content="<%= h(page[:description]) %>">
+<meta property="og:url" content="<%= h(page[:url]) %>">
+<meta property="og:site_name" content="<%= h(cfg['site_name']) %>">
+<meta property="og:locale" content="ja_JP">
+<% if page[:og_image] %><meta property="og:image" content="<%= h(page[:og_image]) %>"><% end %>
+<meta name="twitter:card" content="summary_large_image">
+<% if cfg['draft'] || page[:noindex] %><meta name="robots" content="noindex"><% end %>
+<link rel="icon" href="<%= b %>/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="現場コラム" href="<%= b %>/articles/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="<%= b %>/assets/style.css?v=<%= ver %>">
+<% page[:jsonld].each do |ld| %><script type="application/ld+json"><%= ld %></script>
+<% end %>
+</head>
+<body class="<%= cfg['draft'] ? 'draft' : '' %> page-<%= page[:current] %>"<%= page[:body_style] ? %( style="#{page[:body_style]}") : '' %>>
+<% if page[:current] == 'home' %>
+<div class="loader" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 11h22" stroke="#c8702a" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M20 11v19" stroke="#c8702a" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M13 30h14" stroke="#f4f1ea" stroke-width="3" stroke-linecap="round" fill="none"/></svg></div>
+<% end %>
+<% if page[:progress] %><div class="progress" aria-hidden="true"></div><% end %>
+<div class="draft-bar">下書き表示中：<span class="tbd">黄色マーカー</span>の項目は事実確認・差し替えが必要です（config.json の draft を false にすると消えます）</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="<%= b %>/" aria-label="<%= h(cfg['site_name']) %> トップへ">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#121c27"/><path d="M9 11h22M20 11v19M13 30h14" stroke="#c8702a" stroke-width="3.4" stroke-linecap="round"/><path d="M9 17h6M25 17h6" stroke="#8a98a8" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="logo-text"><b><%= h(cfg['site_name']) %></b><small><%= h(cfg['site_name_en']) %></small></span>
+    </a>
+    <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="メイン">
+      <% [['/service/', '事業内容', 'service'], ['/company/', '会社概要', 'company'], ['/articles/', '現場コラム', 'articles']].each do |href, label, key| %>
+      <a href="<%= b %><%= href %>"<%= page[:current] == key ? ' aria-current="page"' : '' %>><%= label %></a>
+      <% end %>
+      <a class="nav-recruit" href="<%= b %>/recruit/"<%= page[:current] == 'recruit' ? ' aria-current="page"' : '' %>>採用情報</a>
+      <a class="btn btn-sm" href="<%= b %>/contact/">お問い合わせ<span class="arrow">→</span></a>
+    </nav>
+  </div>
+</header>
+<main>
+<%= page[:body] %>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="logo" href="<%= b %>/"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#26364a"/><path d="M9 11h22M20 11v19M13 30h14" stroke="#c8702a" stroke-width="3.4" stroke-linecap="round"/><path d="M9 17h6M25 17h6" stroke="#8a98a8" stroke-width="2" stroke-linecap="round"/></svg><span class="logo-text"><b><%= h(cfg['site_name']) %></b><small><%= h(cfg['site_name_en']) %></small></span></a>
+        <p style="margin-top:22px;line-height:1.9"><%= h(cfg['address']) %><br><%= h(cfg['license']) %></p>
+        <a class="foot-tel" href="tel:<%= cfg['phone'].delete('-') %>"><%= h(cfg['phone']) %></a>
+      </div>
+      <div><h4>Company</h4><ul>
+        <li><a href="<%= b %>/">ホーム</a></li><li><a href="<%= b %>/service/">事業内容</a></li><li><a href="<%= b %>/company/">会社概要</a></li><li><a href="<%= b %>/contact/">お問い合わせ</a></li>
+      </ul></div>
+      <div><h4>Recruit</h4><ul>
+        <li><a href="<%= b %>/recruit/">採用情報</a></li><li><a href="<%= b %>/recruit/#requirements">募集要項</a></li><li><a href="<%= b %>/recruit/?type=visit#entry">現場見学の申し込み</a></li><li><a href="<%= b %>/recruit/#entry">応募フォーム</a></li>
+      </ul></div>
+      <div><h4>Column</h4><ul>
+        <% categories.each do |c| %><li><a href="<%= b %>/articles/<%= c[:slug] %>/"><%= h(c[:name]) %></a></li><% end %>
+      </ul></div>
+    </div>
+    <div class="wordmark" aria-hidden="true">TAMAI KENKO</div>
+    <div class="foot-bottom"><span>© <%= Time.now.year %> <%= h(cfg['site_name']) %></span><a href="<%= b %>/privacy/">プライバシーポリシー</a></div>
+  </div>
+</footer>
+<div class="float-cta">
+<% if page[:current] == 'recruit' %>
+  <a class="btn" href="<%= b %>/recruit/?type=visit#entry">見学したい</a><a class="btn btn-accent" href="<%= b %>/recruit/#entry">応募する</a>
+<% else %>
+  <a class="btn" href="tel:<%= cfg['phone'].delete('-') %>">電話する</a><a class="btn btn-accent" href="<%= b %>/recruit/">採用情報</a>
+<% end %>
+</div>
+<script src="<%= b %>/assets/main.js?v=<%= ver %>" defer></script>
+</body>
+</html>

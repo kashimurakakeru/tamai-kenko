@@ -1,0 +1,30 @@
+<!--meta {"path":"/contact/","title":"お問い合わせ","description":"玉井建工株式会社へのお問い合わせ。軽鉄天井下地・間仕切下地工事のご相談・お見積り、採用についてお気軽にご連絡ください。","current":"contact","jsonld":["breadcrumb"]} -->
+{{page_head:Contact|お問い合わせ|施工のご相談・お見積りはこちらから。採用へのご応募は採用ページのフォームが便利です。}}
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="grid g2" style="margin-bottom:48px">
+      <a class="card reveal" href="tel:{{tel}}" style="text-decoration:none"><span class="num">TEL</span><h3 style="font-family:var(--en);font-size:44px;font-weight:600;letter-spacing:.04em">{{phone}}</h3><p>お急ぎの方はお電話でどうぞ。</p></a>
+      <a class="card reveal" href="{{base}}/recruit/#entry" style="text-decoration:none;background:var(--accent);color:#fff;border-color:var(--accent)"><span class="num" style="color:#fff">RECRUIT</span><h3>採用のご応募・見学</h3><p style="color:rgba(255,255,255,.9)">採用ページの専用フォームから1分で申し込めます →</p></a>
+    </div>
+    <form class="form reveal" data-form="contact" data-endpoint="{{form_endpoint}}" data-phone="{{phone}}">
+      <input type="hidden" name="form" value="contact">
+      <div class="field"><span class="label">お問い合わせの種類<span class="req">必須</span></span>
+        <div class="choices">
+          <label><input type="radio" name="kind" value="estimate" checked required> 施工・お見積り</label>
+          <label><input type="radio" name="kind" value="recruit"> 採用について</label>
+          <label><input type="radio" name="kind" value="other"> その他</label>
+        </div>
+      </div>
+      <div class="grid g2" style="gap:0 20px">
+        <div class="field"><label for="c-company">会社名</label><input id="c-company" type="text" name="company" autocomplete="organization"></div>
+        <div class="field"><label for="c-name">お名前<span class="req">必須</span></label><input id="c-name" type="text" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="c-mail">メールアドレス<span class="req">必須</span></label><input id="c-mail" type="email" name="email" autocomplete="email" required></div>
+        <div class="field"><label for="c-tel">電話番号</label><input id="c-tel" type="tel" name="tel" autocomplete="tel"></div>
+      </div>
+      <div class="field"><label for="c-msg">お問い合わせ内容<span class="req">必須</span></label><textarea id="c-msg" name="message" rows="6" required></textarea></div>
+      <p class="form-note">ご返信に3営業日ほどお時間をいただいております。送信により<a href="{{base}}/privacy/">プライバシーポリシー</a>に同意したものとみなします。</p>
+      <button class="btn btn-accent" type="submit" style="width:100%">この内容で送信する<span class="arrow">→</span></button>
+      <div class="form-msg" role="status"></div>
+    </form>
+  </div>
+</section>

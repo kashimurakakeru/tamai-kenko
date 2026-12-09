@@ -1,0 +1,463 @@
+{
+  "_note": "上から順に1本ずつ記事になる（GitHub Actions が月・木に1本）。done=true は書き終わり。足したいキーワードは末尾に追加するだけでよい。intent: recruit=求職者 / aruaru=現場あるある（SNSで広がる）/ knowledge=業界知識（検索流入を広げる）/ local=地域 / client=発注者",
+  "queue": [
+    {
+      "keyword": "20代 未経験 建設業 転職",
+      "intent": "recruit",
+      "done": true,
+      "slug": "20dai-mikeiken-tenshoku"
+    },
+    {
+      "keyword": "防火区画 壁 下地",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "boka-kukaku"
+    },
+    {
+      "keyword": "内装 独立 一人親方",
+      "intent": "recruit",
+      "done": true,
+      "slug": "dokuritsu-hitorioyakata"
+    },
+    {
+      "keyword": "職人 道具 こだわり",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "dougu-kodawari"
+    },
+    {
+      "keyword": "冬 現場 防寒",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "fuyu-genba-sendai"
+    },
+    {
+      "keyword": "現場 休憩 あるある",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "hiru-kyukei"
+    },
+    {
+      "keyword": "建設業 保護者",
+      "intent": "recruit",
+      "done": true,
+      "slug": "hogosha-muke"
+    },
+    {
+      "keyword": "建設業 女性 職人",
+      "intent": "recruit",
+      "done": true,
+      "slug": "josei-naisou"
+    },
+    {
+      "keyword": "開口補強",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "kaikou-hokyo"
+    },
+    {
+      "keyword": "改修工事 内装下地",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "kaishu-kouji"
+    },
+    {
+      "keyword": "軽天 仕事 説明",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "kazoku-setsumei"
+    },
+    {
+      "keyword": "軽天 あるある",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "keiten-aruaru"
+    },
+    {
+      "keyword": "軽天屋 ボード屋 違い",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "keiten-board-chigai"
+    },
+    {
+      "keyword": "軽天 道具",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "keiten-dougu"
+    },
+    {
+      "keyword": "軽天業者 選び方",
+      "intent": "client",
+      "done": true,
+      "slug": "keiten-gyosha-erabi"
+    },
+    {
+      "keyword": "内装工事 繁忙期",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "keiten-ichinen"
+    },
+    {
+      "keyword": "軽天 きつい",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "keiten-kitsui"
+    },
+    {
+      "keyword": "軽天 向いている人",
+      "intent": "recruit",
+      "done": true,
+      "slug": "keiten-muiteiru-hito"
+    },
+    {
+      "keyword": "軽天 とは",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "keiten-toha"
+    },
+    {
+      "keyword": "軽天 やりがい",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "keiten-yarigai"
+    },
+    {
+      "keyword": "軽天 用語",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "keiten-yougo"
+    },
+    {
+      "keyword": "現場見学 入社 流れ",
+      "intent": "local",
+      "done": true,
+      "slug": "kengaku-flow"
+    },
+    {
+      "keyword": "工場勤務 職人 転職",
+      "intent": "recruit",
+      "done": true,
+      "slug": "koujou-kara-shokunin"
+    },
+    {
+      "keyword": "内装 工期 段取り",
+      "intent": "client",
+      "done": true,
+      "slug": "kouki-dandori"
+    },
+    {
+      "keyword": "高卒 建設業",
+      "intent": "recruit",
+      "done": true,
+      "slug": "kousotsu-kensetsu"
+    },
+    {
+      "keyword": "KY活動 とは",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "ky-katsudo"
+    },
+    {
+      "keyword": "脚立 安全 使い方",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "kyatatsu-anzen"
+    },
+    {
+      "keyword": "建設業 2024年問題 休日",
+      "intent": "recruit",
+      "done": true,
+      "slug": "kyujitsu-2024"
+    },
+    {
+      "keyword": "職人 給料 仕組み",
+      "intent": "recruit",
+      "done": true,
+      "slug": "kyuryo-shikumi"
+    },
+    {
+      "keyword": "レーザー墨出し器 使い方",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "laser-sumidashiki"
+    },
+    {
+      "keyword": "軽量鉄骨下地 木下地 違い",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "lgs-mokushitaji-chigai"
+    },
+    {
+      "keyword": "LGS 天井下地 施工手順",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "lgs-tenjo-sekou-tejun"
+    },
+    {
+      "keyword": "建設 面接 質問",
+      "intent": "recruit",
+      "done": true,
+      "slug": "mensetsu-junbi"
+    },
+    {
+      "keyword": "見えない仕事 誇り",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "mienakunaru-shigoto"
+    },
+    {
+      "keyword": "軽天職人 未経験",
+      "intent": "recruit",
+      "done": true,
+      "slug": "mikeiken-keiten-shokunin"
+    },
+    {
+      "keyword": "軽天 見積り",
+      "intent": "client",
+      "done": true,
+      "slug": "mitsumori-point"
+    },
+    {
+      "keyword": "高校生 就職 建設業 宮城",
+      "intent": "local",
+      "done": true,
+      "slug": "miyagi-koukousei"
+    },
+    {
+      "keyword": "宮城 職人",
+      "intent": "local",
+      "done": true,
+      "slug": "miyagi-shokunin"
+    },
+    {
+      "keyword": "内装仕上げ施工技能士",
+      "intent": "recruit",
+      "done": true,
+      "slug": "naisou-ginoushi"
+    },
+    {
+      "keyword": "内装職人 1日",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "naisou-ichinichi"
+    },
+    {
+      "keyword": "内装工事 種類",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "naisou-kouji-shurui"
+    },
+    {
+      "keyword": "現場 熱中症対策",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "natsu-nechusho"
+    },
+    {
+      "keyword": "オフィス 間仕切り工事",
+      "intent": "client",
+      "done": true,
+      "slug": "office-shikiri"
+    },
+    {
+      "keyword": "仙台 内装工 求人",
+      "intent": "local",
+      "done": true,
+      "slug": "sendai-naisou-kyujin"
+    },
+    {
+      "keyword": "遮音壁 下地",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "shaon-kabe"
+    },
+    {
+      "keyword": "新人 職人 あるある",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "shinjin-aruaru"
+    },
+    {
+      "keyword": "職長 とは",
+      "intent": "recruit",
+      "done": true,
+      "slug": "shokucho-toha"
+    },
+    {
+      "keyword": "内装職人 職業病",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "shokugyoubyou"
+    },
+    {
+      "keyword": "職人言葉",
+      "intent": "aruaru",
+      "done": true,
+      "slug": "shokunin-kotoba"
+    },
+    {
+      "keyword": "スタッド 間隔",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "stud-kankaku"
+    },
+    {
+      "keyword": "墨出し とは",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "sumidashi-toha"
+    },
+    {
+      "keyword": "天井 耐震",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "tenjo-taishin"
+    },
+    {
+      "keyword": "吊りボルト ピッチ",
+      "intent": "knowledge",
+      "done": true,
+      "slug": "tsuri-bolt-pitch"
+    },
+    {
+      "keyword": "ボード屋 あるある",
+      "intent": "aruaru",
+      "done": false
+    },
+    {
+      "keyword": "建設現場 朝礼 あるある",
+      "intent": "aruaru",
+      "done": false
+    },
+    {
+      "keyword": "職人 雨の日 あるある",
+      "intent": "aruaru",
+      "done": false
+    },
+    {
+      "keyword": "職人 年末 あるある",
+      "intent": "aruaru",
+      "done": false
+    },
+    {
+      "keyword": "現場 差し入れ 喜ばれる",
+      "intent": "aruaru",
+      "done": false
+    },
+    {
+      "keyword": "軽天 野縁 19形 25形 違い",
+      "intent": "knowledge",
+      "done": false
+    },
+    {
+      "keyword": "点検口 天井 種類",
+      "intent": "knowledge",
+      "done": false
+    },
+    {
+      "keyword": "天井 ふところ とは",
+      "intent": "knowledge",
+      "done": false
+    },
+    {
+      "keyword": "石膏ボード 種類 内装",
+      "intent": "knowledge",
+      "done": false
+    },
+    {
+      "keyword": "システム天井 とは",
+      "intent": "knowledge",
+      "done": false
+    },
+    {
+      "keyword": "ランナー 固定 方法 軽天",
+      "intent": "knowledge",
+      "done": false
+    },
+    {
+      "keyword": "インパクトドライバー 選び方 職人",
+      "intent": "knowledge",
+      "done": false
+    },
+    {
+      "keyword": "フルハーネス 特別教育 内装",
+      "intent": "knowledge",
+      "done": false
+    },
+    {
+      "keyword": "建設キャリアアップシステム 職人 メリット",
+      "intent": "recruit",
+      "done": false
+    },
+    {
+      "keyword": "30代 未経験 職人 転職",
+      "intent": "recruit",
+      "done": false
+    },
+    {
+      "keyword": "職人 見習い 期間",
+      "intent": "recruit",
+      "done": false
+    },
+    {
+      "keyword": "内装工 将来性",
+      "intent": "recruit",
+      "done": false
+    },
+    {
+      "keyword": "職人 腰痛 対策",
+      "intent": "recruit",
+      "done": false
+    },
+    {
+      "keyword": "建設業 社会保険 加入 確認",
+      "intent": "recruit",
+      "done": false
+    },
+    {
+      "keyword": "職人 運転免許 必要",
+      "intent": "recruit",
+      "done": false
+    },
+    {
+      "keyword": "仙台 建設業 就職",
+      "intent": "local",
+      "done": false
+    },
+    {
+      "keyword": "宮城 内装工事 会社",
+      "intent": "local",
+      "done": false
+    },
+    {
+      "keyword": "仙台 職場見学 高校生",
+      "intent": "local",
+      "done": false
+    },
+    {
+      "keyword": "内装工事 依頼 流れ",
+      "intent": "client",
+      "done": false
+    },
+    {
+      "keyword": "テナント 内装 下地 工事",
+      "intent": "client",
+      "done": false
+    },
+    {
+      "keyword": "病院 改修 内装 工事 注意点",
+      "intent": "client",
+      "done": false
+    },
+    {
+      "keyword": "間仕切り 増設 費用 決まり方",
+      "intent": "client",
+      "done": false
+    },
+    {
+      "keyword": "天井 耐震 改修 相談",
+      "intent": "client",
+      "done": false
+    }
+  ]
+}

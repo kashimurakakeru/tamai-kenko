@@ -1,0 +1,11 @@
+{
+  "_note": "給与（salary_min）を入れると、採用ページに Google しごと検索向けの構造化データ（JobPosting）が出るようになる。事実だけを入れること。",
+  "title": "内装工（軽鉄天井・間仕切下地）／未経験歓迎",
+  "description_html": "<p>仙台市の玉井建工株式会社で、軽量鉄骨天井下地・間仕切壁下地の施工を担当する内装工を募集します。未経験歓迎。道具の使い方から先輩が指導します。</p>",
+  "employment_type": "FULL_TIME",
+  "date_posted": "2026-12-09",
+  "valid_through": "2027-06-30",
+  "salary_min": null,
+  "salary_max": null,
+  "salary_unit": "DAY"
+}
